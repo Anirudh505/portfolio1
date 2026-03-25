@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Anirudh S | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Anirudh S – Full Stack Developer skilled in MERN Stack, React.js, and modern web technologies."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">&lt;AS /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-container">
+      <div class="hero-text fade-in">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Anirudh <span class="glow-text">S</span></h1>
+        <h2 class="hero-role">Full Stack Developer</h2>
+        <p class="hero-tagline">Building scalable, responsive, and modern web applications.</p>
+        <div class="hero-buttons">
+          <a href="https://github.com/Anirudh505" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Projects ↓</a>
+          <a href="resume.pdf" download class="btn btn-outline">⬇ Resume</a>
+          <a href="#contact" class="btn btn-ghost">✉ Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-photo fade-in delay-1">
+        <div class="photo-wrapper">
+          <img src="assets/profile.jpg" alt="Anirudh S"/>
+          <div class="photo-ring"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">About <span class="glow-text">Me</span></h2>
+      <p class="section-sub fade-up">Who I am</p>
+      <div class="about-card glass-card fade-up">
+        <p>Final-year Computer Science Engineering student with experience delivering responsive and scalable web applications. Skilled in MERN Stack, REST APIs, and clean coding practices. Passionate about building impactful solutions with modern technologies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">Tech <span class="glow-text">Stack</span></h2>
+      <p class="section-sub fade-up">Technologies I work with</p>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">Work <span class="glow-text">Experience</span></h2>
+      <p class="section-sub fade-up">My professional journey</p>
+      <div class="glass-card glow-border exp-card fade-up">
+        <div class="exp-header">
+          <img src="assets/dhee-logo.jpg" alt="Dhee Coding Lab" class="exp-logo"/>
+          <div>
+            <h3>Full Stack Developer Intern (MERN)</h3>
+            <p class="exp-company">Dhee Coding Lab</p>
+            <span class="exp-date">Feb 2026 – Present</span>
+          </div>
+        </div>
+        <ul class="exp-list">
+          <li>Built full-stack applications incorporating 10+ features using MERN stack</li>
+          <li>Designed and integrated REST APIs handling 100+ requests/minute</li>
+          <li>Improved backend performance by 30% through code optimization</li>
+          <li>Enhanced UI responsiveness and reduced frontend-related issues</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">Featured <span class="glow-text">Projects</span></h2>
+      <p class="section-sub fade-up">Things I've built</p>
+      <div class="projects-grid">
+        <div class="glass-card glow-border project-card fade-up">
+          <h3>AI-Based Home Security Surveillance System</h3>
+          <p>IoT + ML integration using Haar Cascade, LGBM, and XGBoost for intelligent intrusion detection. Features a real-time dashboard built with React, Node.js, and MongoDB, with GSM-based alert notifications.</p>
+          <div class="tech-tags">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Python</span><span>IoT</span><span>ML</span>
+          </div>
+          <a href="https://github.com/Anirudh505" target="_blank" rel="noopener noreferrer" class="project-link">⟡ View on GitHub ↗</a>
+        </div>
+        <div class="glass-card glow-border project-card fade-up">
+          <h3>Plant Disease Analyzer</h3>
+          <p>CNN-based detection system that identifies plant diseases from leaf images in real-time. Web interface built with HTML, CSS, JavaScript, and Node.js for seamless user interaction.</p>
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>CNN</span><span>Python</span>
+          </div>
+          <a href="https://github.com/Anirudh505" target="_blank" rel="noopener noreferrer" class="project-link">⟡ View on GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">Certifi<span class="glow-text">cations</span></h2>
+      <p class="section-sub fade-up">Professional development & credentials</p>
+      <div class="cert-grid" id="certGrid"></div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">Edu<span class="glow-text">cation</span></h2>
+      <p class="section-sub fade-up">Academic background</p>
+      <div class="edu-timeline" id="eduTimeline"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-heading fade-up">Get In <span class="glow-text">Touch</span></h2>
+      <p class="section-sub fade-up">Let's connect and build something great</p>
+      <div class="contact-grid">
+        <a href="tel:+918971559797" class="glass-card contact-item fade-up">📞 <span>+91 8971559797</span></a>
+        <a href="mailto:anirudhsetty321@gmail.com" class="glass-card contact-item fade-up">✉ <span>anirudhsetty321@gmail.com</span></a>
+        <a href="https://github.com/Anirudh505" target="_blank" rel="noopener noreferrer" class="glass-card contact-item fade-up">⟡ <span>github.com/Anirudh505</span></a>
+        <a href="https://linkedin.com/in/anirudh-shetty-93909225a" target="_blank" rel="noopener noreferrer" class="glass-card contact-item fade-up">💼 <span>LinkedIn</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-name">&lt;AS /&gt;</p>
+      <div class="footer-links">
+        <a href="https://github.com/Anirudh505" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/anirudh-shetty-93909225a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:anirudhsetty321@gmail.com">Email</a>
+      </div>
+      <p class="footer-copy">© 2025 Anirudh S. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
